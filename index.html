@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Mahasiswa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container"> 
+            <img src="1/3.png" alt="Logo Telkom University">
+            <div class="header-text">
+                <div class="faculty">Fakultas Informatika</div>
+                <div class="university">School of Computing<br>Telkom University</div>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="title-container">
+            <span>Exercise</span>
+        </div>
+
+        <div class="content-wrapper">
+            <div class="profile-column">
+                <img src="1/4.png" alt="Foto Profil" class="profile-picture">
+            </div>
+            <div class="form-column">
+                <h2>Data Mahasiswa</h2>
+                <form>
+                    <span class="label">NIM :</span>
+                    <input type="text" name="nim" size="30">
+                    <br><br>
+
+                    <span class="label">Nama :</span>
+                    <input type="text" name="nama" size="45">
+                    <br><br>
+
+                    <span class="label">Tgl Lahir (dd-mm-yyyy) :</span>
+                    <input type="text" name="bday" placeholder="dd/mm/yyyy" size="30">
+                    <br><br>
+
+                    <span class="label">Jenis Kelamin :</span>
+                    <input type="radio" name="jenis_kelamin" value="laki-laki"> Laki-Laki
+                    <input type="radio" name="jenis_kelamin" value="perempuan"> Perempuan
+                    <br><br>
+
+                    <span class="label">Alamat :</span>
+                    <textarea name="alamat" rows="4" cols="47"></textarea>
+                    <br><br>
+
+                    <span class="label">Tinggal di :</span>
+                    <select name="tinggal_di">
+                        <option value="">--pilih--</option>
+                        <option value="kos">Kos/kontrakan</option>
+                        <option value="saudara">Rumah saudara</option>
+                        <option value="orangtua">Rumah orang tua</option>
+                    </select>
+                    <br><br>
+                    <span class="label">Pilih 2 hobi yang paling disukai :</span>
+                    <span style="display: inline-block; vertical-align: top;">
+                        <input type="checkbox" name="hobi" value="science"> Science <br>
+                        <input type="checkbox" name="hobi" value="technology"> Technology <br>
+                        <input type="checkbox" name="hobi" value="art"> Art <br>
+                        <input type="checkbox" name="hobi" value="sport"> Sport
+                    </span>
+                    <br><br>
+
+                    <span class="buttons-container">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </span>
+                </form>
+                <div class="error" id="nimError">NIM tidak boleh kosong</div>
+                <div class="error" id="namaError">Nama tidak boleh kosong</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Tentang Kami</h3>
+                <p>Fakultas Informatika Telkom University adalah lembaga pendidikan yang berfokus pada pengembangan teknologi informasi dan komputasi.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak</h3>
+                <p>Email: info@telkomuniversity.ac.id</p>
+                <p>Phone: (022) 7564108</p>
+            </div>
+            <div class="footer-section">
+                <h3>Lokasi</h3>
+                <p>Jl. Telekomunikasi No. 1</p>
+                <p>Terusan Buah Batu</p>
+                <p>Bandung 40257, Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle">Toggle Dark Mode</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
